@@ -1,0 +1,2 @@
+[install.scopes]
+"@awesome.me" = { token = "$WEBAWESOME_TOKEN", url = "https://npm.cloudsmith.io/fortawesome/webawesome-pro/:_authToken=${WEBAWESOME_TOKEN}" }
